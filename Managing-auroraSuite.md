@@ -1,0 +1,1 @@
+This page is the place for any support regarding the Plugin Marketplace, such as how to update auroraSuite.
