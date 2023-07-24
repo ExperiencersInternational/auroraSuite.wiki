@@ -16,13 +16,15 @@ After that, press Tools and you should be greeted with two options, Manage Plugi
 
 You'll want to click Manage Plugins from those options. After that, you should be greeted a page like this, which will show you all of your plugins, what permissions those plugins have, as well as whether those plugins need an update. If there's a new update for auroraSuite, you should see it in Pending Updates. You can then click the Install button next to auroraSuite.
 
-Since we can't exactly provide an update log on Roblox, there's [one further down on this page for every version](https://github.com/ExperiencersInternational/auroraSuite/wiki/Managing-auroraSuite#update-logs).
+Since we can't exactly provide an update log on Roblox, there's [one further down on this page for every version](https://github.com/ExperiencersInternational/auroraSuite/wiki/Managing-auroraSuite#update-logs). Also, if you want to find what version you're currently running, [follow the guide below](https://github.com/ExperiencersInternational/auroraSuite/wiki/Managing-auroraSuite#how-do-i-find-what-version-of-aurorasuite-im-running).
 
 ![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/e4e59f8b-4d93-4da1-b823-ed424dffedf7)
 
 # How do I find what version of auroraSuite I'm running?
 
 > This guide assumes that the auroraSuite Menu isn't already open and docked. If it is open, all you have to follow is the first and last step.
+
+> This guide works on both Plugin Marketplace and local installations.
 
 I know, it's pretty crucial to know what version and build you're running. Thankfully, it's pretty quick and easy to check it.
 
