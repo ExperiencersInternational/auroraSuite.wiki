@@ -1,8 +1,33 @@
 This page is the place for any support regarding the Plugin Marketplace, such as how to update auroraSuite.
 
+# How to update auroraSuite?
+
+Updating auroraSuite is super simple, here's how to do it.
+
+## Plugin Marketplace instructions
+
+First of all, you want to open a game in Roblox Studio, this'll allow us to get to the plugins tab which we need in order to update auroraSuite. Once you've loaded a game or template, click the Plugins tab at the top. It should look like what's shown below.
+
+![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/7771319d-b8bc-4ec1-8207-eb08bee44c75)
+
+After that, press Tools and you should be greeted with two options, Manage Plugins and Plugin Folder.
+
+![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/abffb6cc-0164-4f89-96b2-1cd80d4b8f6c)
+
+You'll want to click Manage Plugins from those options. After that, you should be greeted a page like this, which will show you all of your plugins, what permissions those plugins have, as well as whether those plugins need an update. If there's a new update for auroraSuite, you should see it in Pending Updates. You can then click the Install button next to auroraSuite.
+
+Since we can't exactly provide an update log on Roblox, there's [one further down on this page for every version](https://github.com/ExperiencersInternational/auroraSuite/wiki/Managing-auroraSuite#update-logs).
+
+![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/e4e59f8b-4d93-4da1-b823-ed424dffedf7)
+
 # Update logs
 
 Here is the changelog for every update to auroraSuite.
+
+## Version 1.5.1
+
+* Fixed the new debug info print in settings, since my tiny brain couldn't figure out how to reference the version or build strings so I had to use a temporary solution
+* Added 2 new icons to icon pack: X Filled and X Outlined (only fitting doing it today since Twitter renamed itself to X)
 
 ## Version 1.5.0
 
