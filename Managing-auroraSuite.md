@@ -20,6 +20,24 @@ Since we can't exactly provide an update log on Roblox, there's [one further dow
 
 ![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/e4e59f8b-4d93-4da1-b823-ed424dffedf7)
 
+# How do I find what version of auroraSuite I'm running?
+
+> This guide assumes that the auroraSuite Menu isn't already open and docked. If it is open, all you have to follow is the first and last step.
+
+I know, it's pretty crucial to know what version and build you're running. Thankfully, it's pretty quick and easy to check it.
+
+First of all, you'll need to open a game or a template in Roblox Studio, since we'll need access to the Plugins tab to do this. Next, we'll need to click on the Plugins tab, you should be greeted with something like this.
+
+![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/7771319d-b8bc-4ec1-8207-eb08bee44c75)
+
+You'll need to find a button that says 'Aurora Menu' in a toolbar named 'auroraSuite (vx.x.x)'. If you only need the version number and not the build number, you've already found it. If you need your build number, click on Aurora Menu and auroraSuite should pop up open in a window.
+
+![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/bfc10b2f-3ffc-4fc1-aa5d-3afe0f7ca1af)
+
+Once the window opens, at the bottom of the window, you should see your auroraSuite build and version, as well as how much time you've spent in Studio whilst auroraSuite has been enabled.
+
+![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/d25dd7ee-5f49-4343-b5a8-e58eb30427fc)
+
 # Update logs
 
 Here is the changelog for every update to auroraSuite.
