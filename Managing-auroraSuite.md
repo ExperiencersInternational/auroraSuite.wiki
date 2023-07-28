@@ -44,6 +44,12 @@ Once the window opens, at the bottom of the window, you should see your auroraSu
 
 Here is the changelog for every update to auroraSuite.
 
+## Version 1.5.2
+
+* Viewport resolution display now displays accurate information when running a game
+* Viewport resolution display is now more optimised for when you are running a game
+* When changing viewport resolution display to the right side, debug text has changed
+
 ## Version 1.5.1
 
 * Fixed the new debug info print in settings, since my tiny brain couldn't figure out how to reference the version or build strings so I had to use a temporary solution
