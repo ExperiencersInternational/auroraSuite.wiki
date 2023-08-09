@@ -46,6 +46,14 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.5.x updates
 
+### Version 1.5.3
+
+* auroraSuite will now add a new auroraSuite-generated tag to certain instances created from running the following tools: Day & Night Cycle, Donation Button, Insert Model from ID, Shift to Sprint, Teleport System and Texture Applier
+* New ChangeHistoryService method is now used for the following tools: Day & Night Cycle, Donation Button, Insert Model from ID, Shift to Sprint, Teleport System and Texture Applier
+* If Debug Mode is enabled, it'll now open the Day & Night Cycle script once finishing creating it from the Day & Night Cycle tool
+* Fixed issue with Shift to Sprint tool ignoring the value in the textbox
+* Shift to Sprint tool will now print a completion message if debug mode is enabled
+
 ### Version 1.5.2
 
 * Viewport resolution display now displays accurate information when running a game
