@@ -46,7 +46,7 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.5.x updates
 
-### Version 1.5.3
+### Version 1.5.3 (released 09/08/2023)
 
 * auroraSuite will now add a new auroraSuite-generated tag to certain instances created from running the following tools: Day & Night Cycle, Donation Button, Insert Model from ID, Shift to Sprint, Teleport System and Texture Applier
 * New ChangeHistoryService method is now used for the following tools: Day & Night Cycle, Donation Button, Insert Model from ID, Shift to Sprint, Teleport System and Texture Applier
@@ -54,18 +54,18 @@ Here is the changelog for every update to auroraSuite.
 * Fixed issue with Shift to Sprint tool ignoring the value in the textbox
 * Shift to Sprint tool will now print a completion message if debug mode is enabled
 
-### Version 1.5.2
+### Version 1.5.2 (released 28/07/2023)
 
 * Viewport resolution display now displays accurate information when running a game
 * Viewport resolution display is now more optimised for when you are running a game
 * When changing viewport resolution display to the right side, debug text has changed
 
-### Version 1.5.1
+### Version 1.5.1 (released 24/07/2023)
 
 * Fixed the new debug info print in settings, since my tiny brain couldn't figure out how to reference the version or build strings so I had to use a temporary solution
 * Added 2 new icons to icon pack: X Filled and X Outlined (only fitting doing it today since Twitter renamed itself to X)
 
-### Version 1.5.0
+### Version 1.5.0 (released 08/06/2023)
 
 * New option in settings to print basic debug info
 * New tool: Shift to Sprint
@@ -77,13 +77,13 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.4.x updates
 
-### Version 1.4.1
+### Version 1.4.1 (released 02/06/2023)
 
 * Made sizing of Roblox Icon Pack tool larger
 * Added new icons to the Roblox Icon Pack tool
 * Added new Unicode characters to the Character Map tool
 
-### Version 1.4.0
+### Version 1.4.0 (released 18/04/2023)
 
 * Fixed typos in certain area
 * Fixed scrolling in the widget not working properly due to about section having wrong size values
@@ -92,12 +92,12 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.3.x updates
 
-### Version 1.3.1
+### Version 1.3.1 (released 07/04/2023)
 
 * File size optimisation by removing unused audio player tool
 * Better insert model behaviour with decals and sounds
 
-### Version 1.3.0
+### Version 1.3.0 (released 23/03/2023)
 
 - Added two new tools: Icon Pack and Roblox Icon Pack
 
@@ -107,7 +107,7 @@ Here is the changelog for every update to auroraSuite.
 
 - Added viewport display on right hand side option, allows for the viewport resolution display TextLabel to appear on the top right instead of the top left (default setting is set to off)
 
-### Version 1.2.0
+### Version 1.2.0 (released 17/03/2023)
 
 - Added preferences page
 - Added debug mode option, uses output more regularly to print items (default setting is set to off)
@@ -118,6 +118,6 @@ Here is the changelog for every update to auroraSuite.
 
 - Updated the donation button creation tool to allow for a price to be inputted
 
-### Version 1.1.0
+### Version 1.1.0 (released 13/03/2023)
 
 - Added two new tools: Viewport Resolution Display and Select instances of classtype
