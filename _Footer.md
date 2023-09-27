@@ -1,0 +1,1 @@
+[Update logs](https://github.com/ExperiencersInternational/auroraSuite/wiki/Managing-auroraSuite#update-logs) | [Download](https://create.roblox.com/marketplace/asset/12757964010)
