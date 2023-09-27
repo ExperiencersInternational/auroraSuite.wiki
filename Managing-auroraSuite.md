@@ -1,10 +1,12 @@
 This page is the place for any support regarding the Plugin Marketplace, such as how to update auroraSuite.
 
-# How to update auroraSuite?
+# FAQ
+
+## How to update auroraSuite?
 
 Updating auroraSuite is super simple, here's how to do it.
 
-## Plugin Marketplace instructions
+### Plugin Marketplace instructions
 
 First of all, you want to open a game in Roblox Studio, this'll allow us to get to the plugins tab which we need in order to update auroraSuite. Once you've loaded a game or template, click the Plugins tab at the top. It should look like what's shown below.
 
@@ -20,7 +22,7 @@ Since we can't exactly provide an update log on Roblox, there's [one further dow
 
 ![image](https://github.com/ExperiencersInternational/auroraSuite/assets/56035537/e4e59f8b-4d93-4da1-b823-ed424dffedf7)
 
-# How do I find what version of auroraSuite I'm running?
+## How do I find what version of auroraSuite I'm running?
 
 > This guide assumes that the auroraSuite Menu isn't already open and docked. If it is open, all you have to follow is the first and last step.
 
@@ -43,6 +45,18 @@ Once the window opens, at the bottom of the window, you should see your auroraSu
 # Update logs
 
 Here is the changelog for every update to auroraSuite.
+
+## 1.6.x updates
+
+### Version 1.6.0 (released 27/09/2023)
+
+* To save on storage space, we've optimised the Icon Pack and Roblox Icon Pack tools to take up over 100KB less space than before, plus with the changes we've made, it's easier for me to add icons to the plugin now
+* New icons are now available for Icon Pack and Roblox Icon Pack
+* When creating using the Day and Night Cycle tool, you can now make it follow UTC time
+* You can now backup preferences for auroraSuite, restoring them will come at a later date
+* Developer Exchange Calculator was renamed to Roblox Fees Calculator for additional clarity
+* Roblox Fees Calculator now supports only calculating DevEx fees instead of calculating both DevEx and Roblox fees
+* Fixed an issue when at first launch of the plugin, instead of setting a value for a Debug value which wasn't used, it now correctly refers to the DebugMode value
 
 ## 1.5.x updates
 
