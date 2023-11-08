@@ -48,6 +48,11 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.6.x updates
 
+### Version 1.6.1 (released 08/11/2023)
+
+* Changed directory of what some Xbox icons in Roblox Icon Pack were pointing to
+* Added PlayStation button icons to Roblox Icon Packs plus favourite, unfavourite and alternative emotes icons
+
 ### Version 1.6.0 (released 27/09/2023)
 
 * To save on storage space, we've optimised the Icon Pack and Roblox Icon Pack tools to take up over 100KB less space than before, plus with the changes we've made, it's easier for me to add icons to the plugin now
