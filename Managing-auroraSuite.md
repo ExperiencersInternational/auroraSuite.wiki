@@ -48,6 +48,15 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.6.x updates
 
+### Version 1.6.2a (released 05/01/2024)
+
+* Changed copyright date to 21-24
+
+### Version 1.6.2 (released 05/01/2024)
+
+* Added new experimental search function
+* Added circle and cylinder icons
+
 ### Version 1.6.1 (released 08/11/2023)
 
 * Changed directory of what some Xbox icons in Roblox Icon Pack were pointing to
