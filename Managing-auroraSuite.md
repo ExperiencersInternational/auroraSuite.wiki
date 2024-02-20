@@ -48,6 +48,10 @@ Here is the changelog for every update to auroraSuite.
 
 ## 1.6.x updates
 
+### Version 1.6.3 (released 20/02/2024)
+
+* Makes changes suggested in #8
+
 ### Version 1.6.2a (released 05/01/2024)
 
 * Changed copyright date to 21-24
