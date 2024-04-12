@@ -46,6 +46,23 @@ Once the window opens, at the bottom of the window, you should see your auroraSu
 
 Here is the changelog for every update to auroraSuite.
 
+## 1.7.x updates
+
+### Version 1.7.0 (released 12/04/2024)
+
+* Migrated all text in plugin to new Builder font ahead of Gotham font removal
+* Updated contributors list to reflect new username and to add a new contributor
+* Slightly adjusted text size for Reserved character in Character Map tool with font changes
+* Other minor UI sizing changes to fit new font
+* Merged GroupMe into the plugin
+* Merged DisableCoreGUIFunctions v2.2.0+aurora into the plugin (changes apply to both plugins, changes marked with ^ only applies to the original plugin)
+* * Removed Help and Settings menus from DisableCoreGUIFunctions
+* * Removed menu from DisableCoreGUIFunctions
+* * Redesigned UI with more space and uses Offset instead of Scale for elements
+* * Changed minimum widget size
+* * ^ End of life messages display on launch, plugin will throw up an error if aurora is installed or it'll warn you if it's not installed
+* Changed copyright date to 2020-24
+
 ## 1.6.x updates
 
 ### Version 1.6.3 (released 20/02/2024)
